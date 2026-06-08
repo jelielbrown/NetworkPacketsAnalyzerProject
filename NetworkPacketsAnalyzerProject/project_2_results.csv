@@ -1,0 +1,49 @@
+Node,Category,Metric,Value
+1,Size,Total Requests,177.0
+1,Size,Total Replies,177.0
+1,Size,Request Bytes,141356.0
+1,Size,Reply Bytes,141356.0
+1,Size,Request Payload Bytes,133922.0
+1,Size,Reply Payload Bytes,133922.0
+1,Time,Average RTT (ms),24.800857692115052
+1,Time,Min RTT (ms),4.601478576660156e-05
+1,Time,Max RTT (ms),554.2113580703735
+1,Time,Throughput (kB/sec),312.44630011618784
+1,Time,Goodput (kB/sec),157.25884472399318
+1,Distance,Average Hop Count,0.23728813559322035
+2,Size,Total Requests,242.0
+2,Size,Total Replies,242.0
+2,Size,Request Bytes,166856.0
+2,Size,Reply Bytes,166856.0
+2,Size,Request Payload Bytes,156692.0
+2,Size,Reply Payload Bytes,156692.0
+2,Time,Average RTT (ms),31.597556766399666
+2,Time,Min RTT (ms),4.696846008300781e-05
+2,Time,Max RTT (ms),741.1259958744049
+2,Time,Throughput (kB/sec),392.79524893914015
+2,Time,Goodput (kB/sec),188.5380616415838
+2,Distance,Average Hop Count,0.743801652892562
+3,Size,Total Requests,170.0
+3,Size,Total Replies,170.0
+3,Size,Request Bytes,115978.0
+3,Size,Reply Bytes,115978.0
+3,Size,Request Payload Bytes,108838.0
+3,Size,Reply Payload Bytes,108838.0
+3,Time,Average RTT (ms),53.88660299497492
+3,Time,Min RTT (ms),4.696846008300781e-05
+3,Time,Max RTT (ms),811.2829270362854
+3,Time,Throughput (kB/sec),171.3708609614624
+3,Time,Goodput (kB/sec),76.24499961297826
+3,Distance,Average Hop Count,0.788235294117647
+4,Size,Total Requests,194.0
+4,Size,Total Replies,194.0
+4,Size,Request Bytes,117620.0
+4,Size,Reply Bytes,117620.0
+4,Size,Request Payload Bytes,109472.0
+4,Size,Reply Payload Bytes,109472.0
+4,Time,Average RTT (ms),24.67016469326216
+4,Time,Min RTT (ms),4.601478576660156e-05
+4,Time,Max RTT (ms),800.9485168457031
+4,Time,Throughput (kB/sec),299.10244876789545
+4,Time,Goodput (kB/sec),132.83088011358456
+4,Distance,Average Hop Count,0.4948453608247423
